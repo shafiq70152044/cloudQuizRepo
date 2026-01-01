@@ -1,0 +1,10 @@
+Iaas=infrastructure as a service
+Pass=platform as a service
+Saas=software as a service
+
+cloud deployment model
+
+public cloud
+private cloud
+hybrid cloud
+
